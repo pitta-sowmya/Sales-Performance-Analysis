@@ -6,7 +6,7 @@ An interactive **Microsoft Power BI dashboard** built to analyze sales performan
 
 > Add a screenshot of your dashboard to this repository and replace the placeholder below.
 
-![Sales Performance Analysis Dashboard](images/dashboard-preview.png)
+![Sales Performance Analysis Dashboard](Sales-Performance-Analysis/blob/main/Dashboard-image.png)
 
 ## Project Objectives
 
