@@ -4,8 +4,6 @@ An interactive **Microsoft Power BI dashboard** built to analyze sales performan
 
 ## Dashboard Preview
 
-> Add a screenshot of your dashboard to this repository and replace the placeholder below.
-
 ![Sales Performance Analysis Dashboard](Dashboard-image.png)
 
 ## Project Objectives
@@ -70,8 +68,7 @@ sales-performance-analysis/
 ├── SALES PERFORMANCE ANALYSIS DASHBOARD.pbix
 ├── sales analysis dataset.csv
 ├── README.md
-└── images/
-    └── dashboard-preview.png
+└─ dashboard-image.png
 ```
 
 Add the `images` folder and a dashboard screenshot before publishing the repository, or remove the preview section if you do not want to include an image.
