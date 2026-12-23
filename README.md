@@ -68,10 +68,8 @@ sales-performance-analysis/
 ├── SALES PERFORMANCE ANALYSIS DASHBOARD.pbix
 ├── sales analysis dataset.csv
 ├── README.md
-└─ dashboard-image.png
+└── dashboard-image.png
 ```
-
-Add the `images` folder and a dashboard screenshot before publishing the repository, or remove the preview section if you do not want to include an image.
 
 ## How to Use
 
@@ -89,30 +87,4 @@ Add the `images` folder and a dashboard screenshot before publishing the reposit
 - **Time-based performance:** examine how revenue changes month by month.
 - **Overall business performance:** review revenue, profit, order count, and profit margin together.
 
-## Learning Outcomes
 
-Through this project, I practised:
-
-- Building an end-to-end interactive report in Power BI.
-- Working with structured sales data and business-related fields.
-- Presenting KPIs and trends through appropriate visualizations.
-- Comparing business performance across categories, regions, and sales channels.
-- Organizing report insights to make sales information easier to interpret.
-
-## Future Improvements
-
-- Add slicers for date, product, category, region, and sales channel.
-- Include product-level profitability and top/bottom product analysis.
-- Add year-over-year or month-over-month comparisons when suitable historical data is available.
-- Improve the report with additional drill-through pages and tooltip details.
-
-## Author
-
-**Sarayu Pitta**
-
-- GitHub: [Add your GitHub profile URL]
-- LinkedIn: [Add your LinkedIn profile URL]
-
----
-
-*This project is intended for learning and portfolio demonstration. The figures and analysis are based on the CSV dataset included in this repository.*
